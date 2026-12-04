@@ -1,8 +1,8 @@
 max-history=4
 
-font="Iosevka Nerd Font 10"
+font=Terminess Nerd Font Mono 12
 
-background-color=#26233a
+background-color=#1A1A1A
 text-color=#E0DEF4
-border-color=#524F67
+border-color=#5A6599
 progress-color=over #31748F
