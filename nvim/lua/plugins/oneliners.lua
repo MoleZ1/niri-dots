@@ -1,28 +1,27 @@
 return {
 	{
-		'windwp/nvim-autopairs',
-		event = 'InsertEnter',
+		"windwp/nvim-autopairs",
+		event = "InsertEnter",
 		config = function()
-			require 'nvim-autopairs'.setup { checkt_ts = true }
-		end
+			require("nvim-autopairs").setup({ checkt_ts = true })
+		end,
 	},
 	{
-		'stevearc/oil.nvim',
-		dependencies = { 'nvim-tree/nvim-web-devicons' },
+		"stevearc/oil.nvim",
+		dependencies = { "nvim-tree/nvim-web-devicons" },
 		lazy = false,
 		config = function()
-			require 'oil'.setup {}
-		end
-
+			require("oil").setup({})
+		end,
 	},
 	{
-		'brenoprata10/nvim-highlight-colors',
+		"brenoprata10/nvim-highlight-colors",
 		config = function()
-			require 'nvim-highlight-colors'.setup {}
-		end
+			require("nvim-highlight-colors").setup({})
+		end,
 	},
 	{
-		'sphamba/smear-cursor.nvim',
+		"sphamba/smear-cursor.nvim",
 		opts = {
 			smear_between_buffers = true,
 			smear_between_neighbors_lines = true,
@@ -40,35 +39,35 @@ return {
 		},
 	},
 	{
-		'rcarriga/nvim-notify',
+		"rcarriga/nvim-notify",
 		config = function()
-			require 'notify'.setup {
-				background_colour = '#000001',
-			}
-			vim.notify = require 'notify'
-		end
-	},
-	{
-		'rachartier/tiny-inline-diagnostic.nvim',
-		event = 'VeryLazy',
-		priority = 1000,
-		config = function()
-			require 'tiny-inline-diagnostic'.setup {
-				preset = 'powerline',
-			}
-			vim.diagnostic.config { virtual_text = false }
+			require("notify").setup({
+				background_colour = "#000001",
+			})
+			vim.notify = require("notify")
 		end,
 	},
 	{
-		'sitiom/nvim-numbertoggle',
-	},
-	{
-		'j-hui/fidget.nvim',
+		"rachartier/tiny-inline-diagnostic.nvim",
+		event = "VeryLazy",
+		priority = 1000,
 		config = function()
-			require 'fidget'.setup {}
-		end
+			require("tiny-inline-diagnostic").setup({
+				preset = "powerline",
+			})
+			vim.diagnostic.config({ virtual_text = false })
+		end,
 	},
 	{
-		'eandrju/cellular-automaton.nvim',
-	}
+		"sitiom/nvim-numbertoggle",
+	},
+	{
+		"j-hui/fidget.nvim",
+		config = function()
+			require("fidget").setup({})
+		end,
+	},
+	{
+		"eandrju/cellular-automaton.nvim",
+	},
 }

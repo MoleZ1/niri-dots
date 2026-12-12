@@ -1,19 +1,19 @@
 return {
 	{
-		'ramojus/mellifluous.nvim',
+		"ramojus/mellifluous.nvim",
 		lazy = false,
 		priority = 1000,
 		config = function()
-			require 'mellifluous'.setup {
+			require("mellifluous").setup({
 				transparent_background = {
 					enabled = true,
 					status_line = true,
 				},
-			}
-			vim.cmd 'colorscheme mellifluous'
-			vim.cmd 'highlight BlinkCmpMenu guibg=none'
-			vim.cmd 'highlight BlinkCmpMenuBorder guibg=none'
-		end
+			})
+			vim.cmd("colorscheme mellifluous")
+			vim.cmd("highlight BlinkCmpMenu guibg=none")
+			vim.cmd("highlight BlinkCmpMenuBorder guibg=none")
+		end,
 	},
 	-- {
 	-- 	'rose-pine/neovim',
@@ -96,10 +96,10 @@ return {
 	--
 	-- },
 	{
-		'nvim-lualine/lualine.nvim',
-		dependencies = { 'nvim-tree/nvim-web-devicons' },
+		"nvim-lualine/lualine.nvim",
+		dependencies = { "nvim-tree/nvim-web-devicons" },
 		config = function()
-			local custom_gruvbox = require 'lualine.themes.gruvbox'
+			local custom_gruvbox = require("lualine.themes.gruvbox")
 
 			custom_gruvbox.normal.a.bg = "#333333"
 			custom_gruvbox.normal.b.bg = "#222222"
@@ -130,10 +130,10 @@ return {
 			custom_gruvbox.command.c.bg = "#000000"
 
 			custom_gruvbox.command.c.fg = "#a89984"
-			require 'lualine'.setup {
+			require("lualine").setup({
 				-- options = { theme = custom_gruvbox }
-				options = { theme = 'auto' }
-			}
-		end
+				options = { theme = "auto" },
+			})
+		end,
 	},
 }

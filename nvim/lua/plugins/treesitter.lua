@@ -1,27 +1,29 @@
 return {
-	'nvim-treesitter/nvim-treesitter',
+	"nvim-treesitter/nvim-treesitter",
 	lazy = false,
-	build = ':TSUpdate',
+	build = ":TSUpdate",
 	config = function()
 		local languages = {
-			'c',
-			'cpp',
-			'css',
-			'html',
-			'json',
-			'lua',
-			'python',
-			'qmljs',
-			'typescript'
+			"c",
+			"cpp",
+			"css",
+			"html",
+			"json",
+			"lua",
+			"python",
+			"qmljs",
+			"typescript",
 		}
 
-		require('nvim-treesitter').install(languages)
+		require("nvim-treesitter").install(languages)
 
-		vim.treesitter.language.register('qmljs', 'qml')
+		vim.treesitter.language.register("qmljs", "qml")
 
-		vim.api.nvim_create_autocmd('FileType', {
-			pattern = vim.list_extend(vim.deepcopy(languages), { 'qml' }),
-			callback = function() vim.treesitter.start() end,
+		vim.api.nvim_create_autocmd("FileType", {
+			pattern = vim.list_extend(vim.deepcopy(languages), { "qml" }),
+			callback = function()
+				vim.treesitter.start()
+			end,
 		})
-	end
+	end,
 }

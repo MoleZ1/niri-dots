@@ -1,24 +1,24 @@
 return {
-	'saghen/blink.cmp',
-	dependencies = { 'rafamadriz/friendly-snippets' },
-	version = '1.*',
+	"saghen/blink.cmp",
+	dependencies = { "rafamadriz/friendly-snippets" },
+	version = "1.*",
 	config = function()
-		require 'blink.cmp'.setup {
+		require("blink.cmp").setup({
 			sources = {
 				default = {
-					'lsp',
-					'path',
+					"lsp",
+					"path",
 				},
 			},
 			keymap = {
-				preset = 'enter',
+				preset = "enter",
 
-				['<S-Tab>'] = { 'select_prev', 'fallback' },
-				['<Tab>'] = { 'select_next', 'fallback' },
+				["<S-Tab>"] = { "select_prev", "fallback" },
+				["<Tab>"] = { "select_next", "fallback" },
 			},
-			appearance = { nerd_font_variant = 'mono' },
+			appearance = { nerd_font_variant = "mono" },
 			completion = { documentation = { auto_show = true } },
-		}
-		vim.cmd 'highlight Pmenu guibg=none'
-	end
+		})
+		vim.cmd("highlight Pmenu guibg=none")
+	end,
 }

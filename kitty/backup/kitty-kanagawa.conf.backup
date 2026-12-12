@@ -44,7 +44,7 @@ background_opacity			0.80
 background_blur					1
 confirm_os_window_close 0
 
-# COLORS
+# Theme Kanawaga
 background					 #181616
 foreground					 #C5C9C5
 selection_background #2D4F67
